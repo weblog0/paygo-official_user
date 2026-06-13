@@ -143,7 +143,7 @@ const BuyPayId = ({
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
                 <div className="flex items-center space-x-2">
                   <span className="text-blue-600 font-medium text-sm">Email:</span>
-                  <span className="text-blue-800 text-sm">managementcompany925@gmail.com</span>
+                  <span className="text-blue-800 text-sm">mondayvictor613@gmail.com</span>
                 </div>
               </div>
 
