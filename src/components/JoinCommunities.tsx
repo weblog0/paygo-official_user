@@ -4,11 +4,11 @@ import { ArrowLeft } from 'lucide-react';
 
 const JoinCommunities = ({ onBack }: { onBack: () => void }) => {
   const handleJoinWhatsApp = () => {
-    window.open('https://whatsapp.com/channel/0029VbB57sodLJuJ26', '_blank');
+    window.open('https://chat.whatsapp.com/HXnKr9t29jW8dm2KQZFssF', '_blank');
   };
 
   const handleJoinTelegram = () => {
-    window.open('https://t.me/+JnyHz6jG6xhlZmY0', '_blank');
+    window.open('https://chat.whatsapp.com/HXnKr9t29jW8dm2KQZFssF', '_blank');
   };
 
   return (
