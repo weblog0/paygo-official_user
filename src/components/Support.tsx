@@ -4,11 +4,11 @@ import { ArrowLeft, MessageCircle } from 'lucide-react';
 
 const Support = ({ onBack }: { onBack: () => void }) => {
   const handleWhatsAppChat = () => {
-    window.open('https://wa.me/+21892-1479531', '_blank');
+    window.open('https://wa.me/+2348163304784', '_blank');
   };
 
   const handleLiveChat = () => {
-    window.open('https://tt.me/Paygo12', '_blank');
+    window.open('https://t.me/sophie82636', '_blank');
   };
 
   return (
