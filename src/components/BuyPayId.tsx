@@ -161,7 +161,7 @@ const BuyPayId = ({
 
                 <div className="flex items-center justify-between py-4 border-b border-gray-200">
                   <span className="text-gray-700 font-medium">Bank Name</span>
-                  <span className="text-xl font-bold text-gray-900">MOMO PSB</span>
+                  <span className="text-xl font-bold text-gray-900">MONIEPPOINT MFB</span>
                 </div>
 
                 <div className="flex items-center justify-between py-4 border-b border-gray-200">
