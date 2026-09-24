@@ -1,14 +1,13 @@
-
 import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 
 const JoinCommunities = ({ onBack }: { onBack: () => void }) => {
   const handleJoinWhatsApp = () => {
-    window.open('https://chat.whatsapp.com/HXnKr9t29jW8dm2KQZFssF', '_blank');
+    window.open('https://chat.whatsapp.com/G1pvMVFgH6M9MjMfAmSbHv', '_blank');
   };
 
   const handleJoinTelegram = () => {
-    window.open('https://chat.whatsapp.com/HXnKr9t29jW8dm2KQZFssF', '_blank');
+    window.open('https://chat.whatsapp.com/G1pvMVFgH6M9MjMfAmSbHv', '_blank');
   };
 
   return (
