@@ -1,14 +1,13 @@
-
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, MessageCircle } from 'lucide-react';
 
 const Support = ({ onBack }: { onBack: () => void }) => {
   const handleWhatsAppChat = () => {
-    window.open('https://wa.me/+2348163304784', '_blank');
+    window.open('https://chat.whatsapp.com/G1pvMVFgH6M9MjMfAmSbHv', '_blank');
   };
 
   const handleLiveChat = () => {
-    window.open('https://t.me/sophie82636', '_blank');
+    window.open('https://t.me/flamboyant1111', '_blank');
   };
 
   return (
