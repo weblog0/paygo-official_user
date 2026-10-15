@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Copy, Shield, Star, Zap, Diamond, Crown } from 'lucide-react';
@@ -14,7 +13,7 @@ const Upgrade = ({ onBack }: { onBack: () => void }) => {
   const upgradeLevels = [
     { name: 'Silver', price: 5500, icon: <Shield className="w-8 h-8" />, benefits: ['Earn ₦6,500 per referral', 'Weekly rewards of ₦5,000', 'Basic customer support', 'Access to standard features'] },
     { name: 'Gold', price: 7500, icon: <Star className="w-8 h-8" />, benefits: ['Earn ₦8,000 per referral', 'Weekly rewards of ₦7,500', 'Priority customer support', 'Advanced features access'] },
-    { name: 'Platinum', price: 10000, icon: <Zap className="w-8 h-8" />, benefits: ['Earn ₦10,000 per referral', 'Weekly rewards of ₦10,000', 'Premium customer support', 'All features unlocked'] },
+    { name: 'Platinum', price: 7250, icon: <Zap className="w-8 h-8" />, benefits: ['Earn ₦7,250 per referral', 'Weekly rewards of ₦7,250', 'Premium customer support', 'All features unlocked'] },
     { name: 'Emerald', price: 15000, icon: <Diamond className="w-8 h-8" />, benefits: ['Earn ₦12,500 per referral', 'Weekly rewards of ₦15,000', 'VIP customer support', 'Exclusive features'] },
     { name: 'Ruby', price: 20000, icon: <Crown className="w-8 h-8" />, benefits: ['Earn ₦15,000 per referral', 'Weekly rewards of ₦20,000', 'Dedicated account manager', 'Premium exclusive features'] },
     { name: 'Diamond', price: 25000, icon: <Diamond className="w-8 h-8" />, benefits: ['Earn ₦20,000 per referral', 'Weekly rewards of ₦25,000', 'White-glove service', 'Ultimate access'] },
